@@ -51,3 +51,4 @@ timestamp,git_sha,benchmark,variant,rows,metric,value,unit,notes
 2026-12-07T12:26:25Z,039c0b7,memory,backend,10000000,rss,315.8,MiB,sampled post-unload
 2026-12-08T13:53:11Z,bfc6ff6,memory,backend,10000000,rss,343.5,MiB,sampled post-unload
 2026-12-09T15:48:47Z,4da2d89,memory,backend,10000000,rss,322,MiB,sampled post-unload
+2026-12-10T17:32:37Z,6df957a,memory,backend,10000000,rss,314.7,MiB,sampled post-unload
